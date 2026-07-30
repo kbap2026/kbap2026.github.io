@@ -1,10 +1,142 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My GitHub Webpage</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Congratulations on Your Final Project!</title>
+    <style>
+        /* Reset and layout setup */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            /* Vibrant multi-colour gradient background */
+            background: linear-gradient(-45deg, #ff007f, #7f00ff, #00bfff, #00ff7f, #ff007f);
+            background-size: 400% 400%;
+            animation: gradientBG 15s ease infinite;
+            overflow: hidden;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Animated moving background */
+        @keyframes gradientBG {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Glassmorphism card effect for content container */
+        .celebration-card {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            padding: 40px 60px;
+            border-radius: 24px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+            max-width: 600px;
+            width: 100%;
+            animation: popIn 1s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.8); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* Colourful badge icon */
+        .badge {
+            font-size: 70px;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+            display: inline-block;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* Main heading with bright text gradient */
+        h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            color: #ffffff;
+            text-shadow: 2px 4px 10px rgba(0, 0, 0, 0.3);
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        /* Subheading paragraph text */
+        p {
+            font-size: 1.3rem;
+            color: #ffffff;
+            margin-bottom: 30px;
+            opacity: 0.95;
+            font-weight: 500;
+            text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Fun, bright interactive button */
+        .btn {
+            display: inline-block;
+            background: #ffffff;
+            color: #7f00ff;
+            font-weight: 700;
+            font-size: 1.1rem;
+            text-decoration: none;
+            padding: 14px 35px;
+            border-radius: 50px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            transition: all 0.3s ease;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 6px 20px rgba(255, 255, 255, 0.4);
+            background: #7f00ff;
+            color: #ffffff;
+        }
+
+        .btn:active {
+            transform: translateY(-1px);
+        }
+
+        /* Responsive scaling for mobile screens */
+        @media (max-width: 480px) {
+            .celebration-card {
+                padding: 30px 20px;
+            }
+            h1 {
+                font-size: 2rem;
+            }
+            p {
+                font-size: 1rem;
+            }
+        }
+    </style>
 </head>
 <body>
-    <h1>Hello World!</h1>
-    <p>Welcome to my website hosted on GitHub Pages.</p>
+
+    <div class="celebration-card">
+        <!-- Visual anchor emoji -->
+        <div class="badge">🎉</div>
+        <h1>Congratulations!</h1>
+        <p>Your final project is complete. Awesome job on reaching this amazing milestone!</p>
+        <a href="#" class="btn" onclick="alert('Cheers to your hard work! 🚀'); return false;">Celebrate!</a>
+    </div>
+
 </body>
 </html>
+
